@@ -12,3 +12,11 @@ Na escrita desse artigo a versão era 3.8.0, faça o download e clique para exec
 
 Depois de finalizar abre um console, teclas Win + R (executar) e digite cmd
 ![](https://i.ibb.co/hXRW9KW/image.png)
+
+Digite no prompt
+`python --version`
+
+Deverá aparecer:
+> Python 3.8.0
+Caso de alguma mensagem do tipo:
+'python' não é reconhecido como um comando interno.... procure o grupo
