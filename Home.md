@@ -1,1 +1,1 @@
-Welcome to the Python-Atibaia-0 wiki!
+Acesse os links ao lado para mais informações.
