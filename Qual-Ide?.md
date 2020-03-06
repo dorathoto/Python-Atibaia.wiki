@@ -29,4 +29,4 @@ Existem muitas IDEs de desenvolvimento, no caso de Python podemos citar algumas 
 * Visual Studio 2019 - paga mas com versão free, código fechado, by Microsoft
 Cada uma tem suas vantagens e desvantagens.
 
-Enfim para que todos possam estar em sintonia, **devemos utilizar a mesma IDE**, seus prints deverão estar na mesma IDE, assim até semana 2 a IDE oficial é do próprio **Python IDLE**
+Enfim para que todos possam estar em sintonia, **devemos utilizar a mesma IDE**, seus prints deverão estar na mesma IDE, assim até semana 7 a IDE oficial é do próprio **Python IDLE**
